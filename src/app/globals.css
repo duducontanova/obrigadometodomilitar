@@ -7,9 +7,9 @@
     --background: 222 61% 6%; /* #050B18 */
     --foreground: 220 21% 75%; /* #B6C3E0 - Icons as base text */
     --card: 221 68% 12%; /* #0B1630 */
-    --card-foreground: 219 100% 86%; /* #D6E9FF - Lighter for contrast */
+    --card-foreground: 219 100% 95%; /* #EAF2FF */
     --popover: 221 68% 12%; /* #0B1630 */
-    --popover-foreground: 219 100% 86%;
+    --popover-foreground: 219 100% 95%;
     --primary: 206 100% 61%; /* #3AB7FF */
     --primary-foreground: 222 61% 6%; /* #050B18 */
     --secondary: 220 44% 17%; /* #101F3D */
@@ -17,7 +17,7 @@
     --muted: 220 44% 17%; /* #101F3D */
     --muted-foreground: 220 21% 62%; /* #9AA6C3 */
     --accent: 224 67% 20%; /* #0F2A5A */
-    --accent-foreground: 220 100% 95%; /* #EAF2FF */
+    --accent-foreground: 219 100% 95%; /* #EAF2FF */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 224 49% 29%; /* #1E3A8A */
@@ -34,9 +34,9 @@
     --background: 222 61% 6%; /* #050B18 */
     --foreground: 220 21% 75%; /* #B6C3E0 - Icons as base text */
     --card: 221 68% 12%; /* #0B1630 */
-    --card-foreground: 219 100% 86%; /* #D6E9FF - Lighter for contrast */
+    --card-foreground: 219 100% 95%; /* #EAF2FF */
     --popover: 221 68% 12%; /* #0B1630 */
-    --popover-foreground: 219 100% 86%;
+    --popover-foreground: 219 100% 95%;
     --primary: 206 100% 61%; /* #3AB7FF */
     --primary-foreground: 222 61% 6%; /* #050B18 */
     --secondary: 220 44% 17%; /* #101F3D */
@@ -44,7 +44,7 @@
     --muted: 220 44% 17%; /* #101F3D */
     --muted-foreground: 220 21% 62%; /* #9AA6C3 */
     --accent: 224 67% 20%; /* #0F2A5A */
-    --accent-foreground: 220 100% 95%; /* #EAF2FF */
+    --accent-foreground: 219 100% 95%; /* #EAF2FF */
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
     --border: 224 49% 29%; /* #1E3A8A */
