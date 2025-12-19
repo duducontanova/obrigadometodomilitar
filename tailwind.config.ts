@@ -98,11 +98,22 @@ export default {
             transform: 'translateY(0)',
           },
         },
+        'pulse-glow': {
+          '0%, 100%': {
+            transform: 'scale(1)',
+            boxShadow: '0 0 15px 0px rgba(255, 209, 102, 0.4)',
+          },
+          '50%': {
+            transform: 'scale(1.02)',
+            boxShadow: '0 0 30px 5px rgba(255, 209, 102, 0.7)',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'fade-up': 'fade-up 0.4s ease-out forwards',
+        'pulse-glow': 'pulse-glow 2.5s infinite ease-in-out',
       },
     },
   },
