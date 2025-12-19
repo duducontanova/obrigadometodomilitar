@@ -22,7 +22,7 @@ export default function ThankYouPage() {
   const showCredentials = true;
 
   return (
-    <main className="flex min-h-screen w-full items-center justify-center bg-background p-4 sm:p-6 md:p-8">
+    <main className="flex min-h-screen w-full items-center justify-center bg-gradient-to-b from-background to-black p-4 sm:p-6 md:p-8">
       <div className="w-full max-w-[520px] space-y-6">
         
         <Card className="overflow-hidden shadow-2xl shadow-black/25 animate-fade-up" style={{ animationDelay: '100ms' }}>
