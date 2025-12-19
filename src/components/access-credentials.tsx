@@ -5,6 +5,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Copy, User, KeyRound, Lock } from "lucide-react";
 import Link from "next/link";
 import { Card, CardContent, CardFooter, CardHeader } from "./ui/card";
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "./ui/tooltip";
 
 type CredentialPillProps = {
   label: string;
@@ -29,17 +30,26 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
             {icon}
             <span>{label}</span>
         </div>
-        <div className="flex items-center gap-2 rounded-full bg-accent p-1.5 pl-4 border">
+        <div className="flex items-center gap-2 rounded-full bg-accent p-1.5 pl-4 border border-border">
             <span className="font-mono text-base font-bold text-accent-foreground truncate flex-1">{value}</span>
-            <Button 
-            variant="ghost" 
-            size="icon" 
-            onClick={handleCopy} 
-            className="h-8 w-8 shrink-0 text-foreground/70 hover:text-accent-foreground hover:bg-white/10 rounded-full"
-            aria-label={`Copiar ${label}`}
-            >
-            <Copy className="h-4 w-4" />
-            </Button>
+            <TooltipProvider>
+                <Tooltip>
+                    <TooltipTrigger asChild>
+                        <Button 
+                            variant="ghost" 
+                            size="icon" 
+                            onClick={handleCopy} 
+                            className="h-8 w-8 shrink-0 text-muted-foreground hover:text-accent-foreground hover:bg-white/10 rounded-full"
+                            aria-label={`Copiar ${label}`}
+                        >
+                            <Copy className="h-4 w-4" />
+                        </Button>
+                    </TooltipTrigger>
+                    <TooltipContent>
+                        <p>Copiar</p>
+                    </TooltipContent>
+                </Tooltip>
+            </TooltipProvider>
         </div>
     </div>
   );
@@ -65,7 +75,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
             ACESSO À ÁREA DE MEMBROS
           </h2>
         </div>
-        <p className="text-center text-sm text-muted-foreground pt-4">Suas credenciais estão logo abaixo 👇</p>
+        <p className="text-center text-sm text-muted-foreground pt-6 px-6">Suas credenciais estão logo abaixo 👇</p>
       </CardHeader>
       <CardContent className="p-6 sm:p-8 space-y-4">
         <CredentialPill label="E-mail:" value={email} icon={<User className="h-4 w-4" />} />
@@ -75,7 +85,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
         <CardFooter className="px-6 sm:px-8 pb-6 sm:pb-8">
           <Button asChild size="lg" className="w-full rounded-full text-base font-bold h-auto py-4 bg-[#2F6AF0] hover:bg-[#2457CC] text-[#FFFFFF]">
             <Link href={accessUrl} target="_blank" aria-label="Acessar Área do Método Sono Militar">
-                <span className="mx-2 text-[#FFD166]">💤</span> ACESSAR ÁREA DE MEMBROS
+                <span className="mx-2 text-[#FFD166]">💤</span> ENTRE AGORA <span className="mx-2 text-[#FFD166]">💤</span>
             </Link>
           </Button>
         </CardFooter>
