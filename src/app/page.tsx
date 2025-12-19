@@ -60,14 +60,14 @@ export default function ThankYouPage() {
           accessUrl={userData.accessUrl}
         />
         
-        <div className="bg-[#B48F4A]/20 dark:bg-[#B48F4A]/10 border border-[#B48F4A]/30 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25" style={{ animationDelay: '300ms' }}>
-          <TriangleAlert className="h-5 w-5 text-[#FBBF24] shrink-0 mt-1" />
+        <div className="bg-yellow-500/10 border border-yellow-500/20 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25" style={{ animationDelay: '300ms' }}>
+          <TriangleAlert className="h-5 w-5 text-yellow-400 shrink-0 mt-1" />
           <div>
-            <h3 className="font-headline font-bold text-[#FBBF24]">🚨 AVISO IMPORTANTE!</h3>
-            <p className="text-sm text-white/80 mt-1">
+            <h3 className="font-headline font-bold text-yellow-400">🚨 AVISO IMPORTANTE!</h3>
+            <p className="text-sm text-yellow-100/80 mt-1">
               Salve este link nos favoritos e anote seu email e senha num local seguro. Se preferir, use o botão “<span className="font-bold">Copiar</span>” ao lado das credenciais.
             </p>
-            <p className="text-xs text-white/60 mt-4">
+            <p className="text-xs text-yellow-100/60 mt-4">
               Se precisar de ajuda, responda o e-mail de confirmação ou clique em <Link href={userData.supportUrl} className="underline hover:text-primary">Suporte</Link> — nossa equipe responde em até 24h. Desejamos noites reparadoras! 🌙
             </p>
           </div>
