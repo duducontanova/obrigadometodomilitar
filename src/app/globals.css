@@ -63,6 +63,6 @@
     @apply border-border;
   }
   body {
-    @apply bg-gradient-to-b from-[#0f172a] to-[#0ea5e9] text-foreground;
+    @apply bg-black text-foreground;
   }
 }
