@@ -50,7 +50,7 @@ export default function ThankYouPage() {
                 Obrigad@ por confiar no Método Sono Militar — sua jornada para noites profundas começa agora! 💪🌙
               </p>
               <p className="mt-4 text-sm text-card-foreground/80 max-w-2xl mx-auto">
-                Você agora tem acesso completo ao Método: aulas, áudios de relaxamento, roteiros noturnos e plano prático de 21 dias.
+                Você agora tem acesso completo ao Método: mais de 10 aulas, vídeos, ebook oficial, planilha semanal e checklist diário do sono.
               </p>
             </div>
           </CardContent>
