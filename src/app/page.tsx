@@ -22,7 +22,7 @@ export default function ThankYouPage() {
   const showCredentials = true;
 
   return (
-    <main className="flex min-h-screen w-full items-center justify-center bg-black p-4 sm:p-6 md:p-8">
+    <main className="flex min-h-screen w-full items-center justify-center bg-background p-4 sm:p-6 md:p-8">
       <div className="w-full max-w-[520px] space-y-6">
         
         <Card className="overflow-hidden shadow-2xl shadow-black/25 animate-fade-up" style={{ animationDelay: '100ms' }}>
@@ -44,10 +44,10 @@ export default function ThankYouPage() {
                 🎖️ Uhul — Compra Confirmada!
               </h1>
               <p className="mt-2 font-headline text-xl md:text-2xl font-bold text-card-foreground">Bem-vindo ao Método Sono Militar 🛌💤</p>
-              <p className="mt-4 text-[#38bdf8] font-bold">
+              <p className="mt-4 text-primary font-bold">
                 Obrigado(a) por confiar no Método Sono Militar — sua jornada para noites profundas começa agora! 💪🌙
               </p>
-              <p className="mt-4 text-sm text-card-foreground/80 max-w-2xl mx-auto">
+              <p className="mt-4 text-sm text-muted-foreground max-w-2xl mx-auto">
                 Você agora tem acesso completo ao Método: mais de 10 aulas, vídeos, ebook oficial, planilha semanal e checklist diário do sono.
               </p>
             </div>
