@@ -65,7 +65,7 @@ export default function ThankYouPage() {
           <div>
             <h3 className="font-headline font-bold text-black dark:text-black">🚨 AVISO IMPORTANTE!</h3>
             <p className="text-sm text-black/80 dark:text-black/80 mt-1">
-              Salve este link nos favoritos e anote sua senha num local seguro. Assim você acessa rapidamente sempre que quiser retomar o método. Se preferir, use o botão “Copiar” ao lado das credenciais.
+              Salve este link nos favoritos e anote seu email e senha num local seguro. Se preferir, use o botão “Copiar” ao lado das credenciais.
             </p>
             <p className="text-xs text-black/60 dark:text-black/60 mt-4">
               Se precisar de ajuda, responda o e-mail de confirmação ou clique em <Link href={userData.supportUrl} className="underline hover:text-primary">Suporte</Link> — nossa equipe responde em até 24h. Desejamos noites reparadoras! 🌙
