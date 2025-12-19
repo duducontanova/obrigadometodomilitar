@@ -7,7 +7,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { AccessCredentials } from "@/components/access-credentials";
-import { Lightbulb } from "lucide-react";
+import { TriangleAlert } from "lucide-react";
 
 export default function ThankYouPage() {
   const heroImage = PlaceHolderImages.find((img) => img.id === "sleep-hero");
@@ -61,9 +61,9 @@ export default function ThankYouPage() {
         />
         
         <div className="bg-card/80 dark:bg-card/50 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25 text-black" style={{ animationDelay: '300ms' }}>
-          <Lightbulb className="h-5 w-5 text-primary shrink-0 mt-1" />
+          <TriangleAlert className="h-5 w-5 text-primary shrink-0 mt-1" />
           <div>
-            <h3 className="font-headline font-bold text-black dark:text-black">💡 DICA RÁPIDA:</h3>
+            <h3 className="font-headline font-bold text-black dark:text-black">🚨 AVISO IMPORTANTE!</h3>
             <p className="text-sm text-black/80 dark:text-black/80 mt-1">
               Salve este link nos favoritos e anote sua senha num local seguro. Assim você acessa rapidamente sempre que quiser retomar o método. Se preferir, use o botão “Copiar” ao lado das credenciais.
             </p>
