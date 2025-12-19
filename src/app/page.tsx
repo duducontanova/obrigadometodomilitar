@@ -16,7 +16,7 @@ export default function ThankYouPage() {
   
   const userData = {
     email: 'metodomilitar@gmail.com',
-    password: 'senha-gerada-auto',
+    password: 'dormirbem2026',
     accessUrl: '#',
     supportUrl: 'mailto:suporte@metodosonomilitar.com',
   };
