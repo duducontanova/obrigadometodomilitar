@@ -15,7 +15,7 @@ export default function ThankYouPage() {
   const heroImage = PlaceHolderImages.find((img) => img.id === "sleep-hero");
   
   const userData = {
-    email: 'seu.email@exemplo.com',
+    email: 'metodomilitar@gmail.com',
     password: 'senha-gerada-auto',
     accessUrl: '#',
     supportUrl: 'mailto:suporte@metodosonomilitar.com',
@@ -24,7 +24,7 @@ export default function ThankYouPage() {
   const showCredentials = true; // This can be controlled by backend/props
 
   return (
-    <main className="flex min-h-screen w-full items-center justify-center p-4 sm:p-6 md:p-8">
+    <main className="flex min-h-screen w-full items-center justify-center bg-black p-4 sm:p-6 md:p-8">
       <div className="w-full max-w-[720px] space-y-6">
         
         <Card className="overflow-hidden shadow-2xl shadow-black/25 animate-fade-up" style={{ animationDelay: '100ms' }}>
@@ -76,7 +76,7 @@ export default function ThankYouPage() {
           )}
         </Card>
         
-        <div className="bg-card/80 dark:bg-card/50 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25" style={{ animationDelay: '300ms' }}>
+        <div className="bg-card/80 dark:bg-card/50 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25 text-black" style={{ animationDelay: '300ms' }}>
           <Lightbulb className="h-5 w-5 text-primary shrink-0 mt-1" />
           <div>
             <h3 className="font-headline font-bold text-black dark:text-black">💡 DICA RÁPIDA:</h3>
