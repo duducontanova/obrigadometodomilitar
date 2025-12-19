@@ -68,7 +68,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
         <p className="text-center text-sm text-slate-400 pt-4">Suas credenciais estão logo abaixo 👇</p>
       </CardHeader>
       <CardContent className="p-6 sm:p-8 space-y-4">
-        <CredentialPill label="Conecte-se:" value={email} icon={<User className="h-4 w-4" />} />
+        <CredentialPill label="E-mail:" value={email} icon={<User className="h-4 w-4" />} />
         {password && <CredentialPill label="Senha:" value={password} icon={<KeyRound className="h-4 w-4" />} />}
       </CardContent>
       {password && (
