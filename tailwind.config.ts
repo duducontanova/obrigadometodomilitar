@@ -113,7 +113,7 @@ export default {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'fade-up': 'fade-up 0.4s ease-out forwards',
-        'pulse-glow': 'pulse-glow 3.5s infinite ease-in-out',
+        'pulse-glow': 'pulse-glow 5s infinite ease-in-out',
       },
     },
   },
