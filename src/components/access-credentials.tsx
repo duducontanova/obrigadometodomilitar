@@ -83,9 +83,9 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
       </CardContent>
       {password && (
         <CardFooter className="px-6 sm:px-8 pb-6 sm:pb-8">
-          <Button asChild size="lg" className="w-full rounded-full text-base font-bold h-auto py-4 bg-[#2F6AF0] hover:bg-[#2457CC] text-[#FFFFFF]">
+          <Button asChild size="lg" className="w-full rounded-full text-base font-bold h-auto py-4 bg-[#FFD166] hover:bg-[#FFC744] text-background shadow-lg shadow-yellow-500/20 transition-all duration-300 transform hover:scale-105">
             <Link href={accessUrl} target="_blank" aria-label="Acessar Área do Método Sono Militar">
-                <span className="mx-2 text-[#FFD166]">💤</span> ENTRE AGORA <span className="mx-2 text-[#FFD166]">💤</span>
+                <span className="mx-2">💤</span> ENTRE AGORA <span className="mx-2">💤</span>
             </Link>
           </Button>
         </CardFooter>
