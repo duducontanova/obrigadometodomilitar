@@ -63,7 +63,7 @@ export default function ThankYouPage() {
         <div className="bg-yellow-500/10 border border-yellow-500/20 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25" style={{ animationDelay: '300ms' }}>
           <TriangleAlert className="h-5 w-5 text-yellow-400 shrink-0 mt-1" />
           <div>
-            <h3 className="font-headline font-bold text-yellow-400">🚨 AVISO IMPORTANTE!</h3>
+            <h3 className="font-headline font-bold text-yellow-400">AVISO IMPORTANTE!</h3>
             <p className="text-sm text-yellow-100/80 mt-1">
               Salve este link nos favoritos e anote seu email e senha num local seguro. Se preferir, use o botão “<span className="font-bold">Copiar</span>” ao lado das credenciais.
             </p>
