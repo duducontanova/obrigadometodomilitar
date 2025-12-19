@@ -15,7 +15,7 @@ export default function ThankYouPage() {
   const userData = {
     email: 'metodomilitar@gmail.com',
     password: 'dormirbem2026',
-    accessUrl: '#',
+    accessUrl: 'https://metodosonomilitar0.netlify.app/',
     supportUrl: 'mailto:suporte@metodosonomilitar.com',
   };
 
@@ -40,7 +40,7 @@ export default function ThankYouPage() {
               </div>
             )}
             <div className="p-6 sm:p-8 text-center">
-              <h1 className="font-headline text-2xl md:text-3xl font-bold text-card-foreground">
+              <h1 className="font-headline text-2xl md:text-3xl font-bold text-white">
                 🎖️ Uhul — Compra Confirmada!
               </h1>
               <p className="mt-2 font-headline text-xl md:text-2xl font-bold text-card-foreground">Bem-vindo ao Método Sono Militar 🛌💤</p>
