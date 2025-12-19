@@ -44,7 +44,7 @@ export default function ThankYouPage() {
                 🎖️ Uhul — Compra Confirmada!
               </h1>
               <p className="mt-2 font-headline text-xl md:text-2xl font-bold text-card-foreground">Bem-vindo ao Método Sono Militar 🛌💤</p>
-              <p className="mt-4 text-primary italic">
+              <p className="mt-4 text-[#38bdf8] font-bold">
                 Obrigado(a) por confiar no Método Sono Militar — sua jornada para noites profundas começa agora! 💪🌙
               </p>
               <p className="mt-4 text-sm text-card-foreground/80 max-w-2xl mx-auto">
