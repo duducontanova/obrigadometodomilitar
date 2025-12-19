@@ -23,7 +23,7 @@ export default function ThankYouPage() {
 
   return (
     <main className="flex min-h-screen w-full items-center justify-center bg-black p-4 sm:p-6 md:p-8">
-      <div className="w-full max-w-[720px] space-y-6">
+      <div className="w-full max-w-[600px] space-y-6">
         
         <Card className="overflow-hidden shadow-2xl shadow-black/25 animate-fade-up" style={{ animationDelay: '100ms' }}>
           <CardContent className="p-0">
