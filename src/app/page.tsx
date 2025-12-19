@@ -79,11 +79,11 @@ export default function ThankYouPage() {
         <div className="bg-card/80 dark:bg-card/50 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25" style={{ animationDelay: '300ms' }}>
           <Lightbulb className="h-5 w-5 text-primary shrink-0 mt-1" />
           <div>
-            <h3 className="font-headline font-bold text-foreground">💡 Dica rápida:</h3>
-            <p className="text-sm text-foreground/80 mt-1">
+            <h3 className="font-headline font-bold text-black dark:text-black">💡 Dica rápida:</h3>
+            <p className="text-sm text-black/80 dark:text-black/80 mt-1">
               Salve este link nos favoritos e anote sua senha num local seguro. Assim você acessa rapidamente sempre que quiser retomar o método. Se preferir, use o botão “Copiar” ao lado das credenciais.
             </p>
-            <p className="text-xs text-foreground/60 mt-4">
+            <p className="text-xs text-black/60 dark:text-black/60 mt-4">
               Se precisar de ajuda, responda o e-mail de confirmação ou clique em <Link href={userData.supportUrl} className="underline hover:text-primary">Suporte</Link> — nossa equipe responde em até 24h. Desejamos noites reparadoras! 🌙
             </p>
           </div>
