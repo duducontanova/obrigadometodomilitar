@@ -76,7 +76,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
             ACESSO À ÁREA DE MEMBROS
           </h2>
         </div>
-        <p className="text-center text-sm text-muted-foreground pt-6 px-6">Suas credenciais para entrar estão logo abaixo 👇</p>
+        <p className="text-center text-sm text-muted-foreground pt-6 px-6">Use esse email e senha abaixo para entra na Área de Membros.</p>
       </CardHeader>
       <CardContent className="p-6 sm:p-8 space-y-4">
         <CredentialPill label="E-mail:" value={email} icon={<User className="h-4 w-4" />} />
