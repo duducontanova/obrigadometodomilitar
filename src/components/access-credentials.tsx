@@ -39,11 +39,11 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
                             variant="ghost" 
                             size="icon" 
                             onClick={handleCopy} 
-                            className="h-auto shrink-0 text-muted-foreground hover:text-accent-foreground hover:bg-white/10 rounded-full px-3 py-1.5"
+                            className="h-auto shrink-0 text-muted-foreground hover:text-accent-foreground hover:bg-white/10 rounded-full px-2 md:px-3 py-1.5"
                             aria-label={`Copiar ${label}`}
                         >
                             <Copy className="h-4 w-4" />
-                            <span className="ml-2 text-xs md:hidden">Copiar</span>
+                            <span className="ml-1 md:ml-2 text-xs md:hidden">Copiar</span>
                         </Button>
                     </TooltipTrigger>
                     <TooltipContent className="hidden md:block">
@@ -84,7 +84,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
       </CardContent>
       {password && (
         <CardFooter className="px-6 sm:px-8 pb-6 sm:pb-8">
-          <Button asChild size="lg" className="w-full rounded-full text-base font-bold h-auto py-4 bg-[#FFD166] hover:bg-[#FFC744] text-background shadow-lg shadow-yellow-500/20 transition-all duration-300 transform hover:scale-105 animate-pulse-glow">
+          <Button asChild size="lg" className="w-full rounded-full text-base font-bold h-auto py-4 bg-[#FFD166] hover:bg-[#FFC744] text-background shadow-lg shadow-yellow-500/20 transition-all duration-300 transform hover:scale-105">
             <Link href="https://metodosonomilitar0.netlify.app/" target="_blank" aria-label="Acessar Área do Método Sono Militar">
                 ENTRE AGORA
             </Link>
