@@ -7,7 +7,7 @@
     --background: 222 61% 6%; /* #050B18 */
     --foreground: 220 21% 75%; /* #B6C3E0 - Icons as base text */
     --card: 221 68% 12%; /* #0B1630 */
-    --card-foreground: 219 100% 95%; /* #EAF2FF */
+    --card-foreground: 210 100% 98%; /* #F8FBFF */
     --popover: 221 68% 12%; /* #0B1630 */
     --popover-foreground: 219 100% 95%;
     --primary: 206 100% 61%; /* #3AB7FF */
@@ -34,7 +34,7 @@
     --background: 222 61% 6%; /* #050B18 */
     --foreground: 220 21% 75%; /* #B6C3E0 - Icons as base text */
     --card: 221 68% 12%; /* #0B1630 */
-    --card-foreground: 219 100% 95%; /* #EAF2FF */
+    --card-foreground: 210 100% 98%; /* #F8FBFF */
     --popover: 221 68% 12%; /* #0B1630 */
     --popover-foreground: 219 100% 95%;
     --primary: 206 100% 61%; /* #3AB7FF */
