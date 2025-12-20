@@ -54,12 +54,6 @@ export default function ThankYouPage() {
           </CardContent>
         </Card>
 
-        <AccessCredentials 
-          email={userData.email} 
-          password={showCredentials ? userData.password : undefined}
-          accessUrl={userData.accessUrl}
-        />
-        
         <div className="bg-yellow-500/10 border border-yellow-500/20 backdrop-blur-sm p-4 rounded-lg flex items-start gap-4 animate-fade-up shadow-2xl shadow-black/25" style={{ animationDelay: '300ms' }}>
           <TriangleAlert className="h-5 w-5 text-yellow-400 shrink-0 mt-1" />
           <div>
@@ -69,6 +63,12 @@ export default function ThankYouPage() {
             </p>
           </div>
         </div>
+
+        <AccessCredentials 
+          email={userData.email} 
+          password={showCredentials ? userData.password : undefined}
+          accessUrl={userData.accessUrl}
+        />
         
       </div>
     </main>
