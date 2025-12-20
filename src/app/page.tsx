@@ -67,9 +67,6 @@ export default function ThankYouPage() {
             <p className="text-sm text-yellow-100/80 mt-1">
               Logo abaixo está o seu email e senha para entrar na Área de Membros. Anote seu email e senha num local seguro.
             </p>
-            <p className="text-xs text-yellow-100/60 mt-4">
-              Se precisar de ajuda, responda o e-mail de confirmação ou clique em <Link href={userData.supportUrl} className="underline hover:text-primary">Suporte</Link> — nossa equipe responde em até 24h. Desejamos noites reparadoras! 🌙
-            </p>
           </div>
         </div>
         
