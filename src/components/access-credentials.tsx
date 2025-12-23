@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -76,7 +77,10 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
             ACESSO À ÁREA DE MEMBROS
           </h2>
         </div>
-        <p className="text-center text-sm text-muted-foreground pt-6 px-6">Copie esse <strong className="text-accent-foreground">email</strong> e <strong className="text-accent-foreground">senha</strong> abaixo para entrar na Área de Membros.</p>
+        <div className="pt-6 px-6">
+          <p className="text-center text-sm text-muted-foreground">Copie esse <strong className="text-accent-foreground">email</strong> e <strong className="text-accent-foreground">senha</strong> abaixo para entrar na Área de Membros.</p>
+          <p className="text-center text-2xl mt-2">👇</p>
+        </div>
       </CardHeader>
       <CardContent className="p-6 sm:p-8 space-y-4">
         <CredentialPill label="E-mail:" value={email} icon={<User className="h-4 w-4" />} />
