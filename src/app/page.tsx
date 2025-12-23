@@ -45,7 +45,7 @@ export default function ThankYouPage() {
               </h1>
               <p className="mt-2 font-headline text-xl md:text-2xl font-bold text-card-foreground">Bem-vindo ao Método Sono Militar 🛌💤</p>
               <p className="mt-4 text-primary font-bold">
-                Obrigado(a) por confiar no Método Sono Militar — sua jornada para noites profundas começa agora! 💪🌙
+                Obrigado(a) por confiar no Método Sono Militar — sua jornada para noites profundas começa agora!
               </p>
               <p className="mt-4 text-sm text-muted-foreground max-w-2xl mx-auto">
                 Você agora tem acesso completo ao Método: mais de 10 aulas, vídeos, ebook oficial, planilha semanal e checklist diário do sono.
