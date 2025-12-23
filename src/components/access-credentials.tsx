@@ -7,6 +7,7 @@ import { Copy, User, KeyRound, Lock } from "lucide-react";
 import Link from "next/link";
 import { Card, CardContent, CardFooter, CardHeader } from "./ui/card";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "./ui/tooltip";
+import { cn } from "@/lib/utils";
 
 type CredentialPillProps = {
   label: string;
@@ -25,6 +26,8 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
     });
   };
 
+  const isEmail = label.toLowerCase().includes('e-mail');
+
   return (
     <div className="w-full space-y-2">
         <div className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -32,7 +35,10 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
             <span>{label}</span>
         </div>
         <div className="flex items-center gap-2 rounded-full bg-accent p-1.5 pl-4 border border-border">
-            <span className="font-mono text-base font-bold text-accent-foreground truncate flex-1">{value}</span>
+            <span className={cn(
+              "font-mono text-base font-bold flex-1",
+              isEmail ? "text-yellow-400" : "text-accent-foreground",
+            )}>{value}</span>
             <TooltipProvider>
                 <Tooltip>
                     <TooltipTrigger asChild>
