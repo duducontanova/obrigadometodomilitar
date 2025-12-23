@@ -59,7 +59,7 @@ export default function ThankYouPage() {
           <div>
             <h3 className="font-headline font-bold text-yellow-400">AVISO IMPORTANTE!</h3>
             <p className="text-sm text-yellow-100/80 mt-1">
-              Logo abaixo está o email e senha que você deverá usar para entrar na Área de Membros. Anote esse email e senha num local seguro
+              Logo abaixo está o email e senha que você deverá usar para entrar na Área de Membros. SOMENTE esse email e senha deverá ser usado para fazer login.
             </p>
           </div>
         </div>
