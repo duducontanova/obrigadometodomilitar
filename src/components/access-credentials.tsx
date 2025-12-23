@@ -38,7 +38,7 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
         <div className="flex items-center gap-2 rounded-full bg-accent p-1.5 pl-4 border border-border">
             <span className={cn(
               "font-mono text-base font-bold flex-1",
-              isEmail && "text-yellow-400",
+              isEmail && "text-red-500",
               isPassword && "text-red-500",
               !isEmail && !isPassword && "text-accent-foreground"
             )}>{value}</span>
@@ -49,7 +49,7 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
                             variant="ghost" 
                             size="icon" 
                             onClick={handleCopy} 
-                            className="h-auto shrink-0 text-muted-foreground hover:text-accent-foreground hover:bg-white/10 rounded-full px-2 md:px-3 py-1.5"
+                            className="h-auto shrink-0 text-muted-foreground hover:text-accent-foreground hover:bg-white/10 rounded-full px-2 py-1.5"
                             aria-label={`Copiar ${label}`}
                         >
                             <Copy className="h-4 w-4" />
