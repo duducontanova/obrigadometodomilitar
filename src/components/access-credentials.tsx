@@ -26,7 +26,7 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
     });
   };
 
-  const isEmail = label.toLowerCase().includes('e-mail');
+  const isHighlighted = label.toLowerCase().includes('e-mail') || label.toLowerCase().includes('senha');
 
   return (
     <div className="w-full space-y-2">
@@ -37,7 +37,7 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
         <div className="flex items-center gap-2 rounded-full bg-accent p-1.5 pl-4 border border-border">
             <span className={cn(
               "font-mono text-base font-bold flex-1",
-              isEmail ? "text-yellow-400" : "text-accent-foreground",
+              isHighlighted ? "text-yellow-400" : "text-accent-foreground",
             )}>{value}</span>
             <TooltipProvider>
                 <Tooltip>
