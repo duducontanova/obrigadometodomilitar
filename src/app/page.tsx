@@ -41,7 +41,7 @@ export default function ThankYouPage() {
             )}
             <div className="p-6 sm:p-8 text-center">
               <h1 className="font-headline text-2xl md:text-3xl font-bold text-white">
-                🎖️ Uhul — Compra Confirmada!
+                Uhul — Compra Confirmada!
               </h1>
               <p className="mt-2 font-headline text-xl md:text-2xl font-bold text-card-foreground">Bem-vindo ao Método Sono Militar 🛌💤</p>
               <p className="mt-4 text-primary font-bold">
@@ -59,7 +59,7 @@ export default function ThankYouPage() {
           <div>
             <h3 className="font-headline font-bold text-yellow-400">AVISO IMPORTANTE!</h3>
             <p className="text-sm text-yellow-100/80 mt-1">
-              Logo abaixo está o seu email e senha para entrar na Área de Membros. Anote seu email e senha num local seguro.
+              Logo abaixo está o email e senha que você deverá usar para entrar na Área de Membros. Anote esse email e senha num local seguro
             </p>
           </div>
         </div>
