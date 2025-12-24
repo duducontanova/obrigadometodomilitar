@@ -85,7 +85,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
           </h2>
         </div>
         <div className="pt-6 px-6">
-          <p className="text-center text-sm text-muted-foreground">Copie <strong className="text-[#FFD166]">EXATAMENTE</strong> esse <strong>email</strong> e <strong>senha</strong> abaixo para entrar na Área de Membros.</p>
+          <p className="text-center text-sm text-muted-foreground">Copie <strong className="text-[#FFD166]">EXATAMENTE</strong> esse <strong>email</strong> e <strong>senha</strong> abaixo que estão em verdes para entrar na Área de Membros.</p>
           <p className="text-center text-2xl mt-2">👇</p>
         </div>
       </CardHeader>
