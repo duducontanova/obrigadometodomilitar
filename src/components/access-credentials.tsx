@@ -38,7 +38,7 @@ function CredentialPill({ label, value, icon }: CredentialPillProps) {
         <div className="flex items-center gap-2 rounded-full bg-accent p-1.5 pl-4 border border-border">
             <span className={cn(
               "font-mono text-base font-bold flex-1",
-              (isEmail || isPassword) && "text-red-500"
+              (isEmail || isPassword) && "text-[#09ed05]"
             )}>{value}</span>
             <TooltipProvider>
                 <Tooltip>
@@ -85,7 +85,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
           </h2>
         </div>
         <div className="pt-6 px-6">
-          <p className="text-center text-sm text-muted-foreground">Copie <strong className="text-[#FFD166]">EXATAMENTE</strong> esse <strong className="text-accent-foreground">email</strong> e <strong className="text-accent-foreground">senha</strong> abaixo para entrar na Área de Membros.</p>
+          <p className="text-center text-sm text-muted-foreground">Copie <strong className="text-[#FFD166]">EXATAMENTE</strong> esse <strong>email</strong> e <strong>senha</strong> abaixo para entrar na Área de Membros.</p>
           <p className="text-center text-2xl mt-2">👇</p>
         </div>
       </CardHeader>
