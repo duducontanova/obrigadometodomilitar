@@ -21,7 +21,7 @@ export function AccessCredentials({ email, password, accessUrl }: AccessCredenti
         <CardFooter className="p-6 sm:p-8">
           <Button asChild size="lg" className="w-full rounded-full text-base font-bold h-auto py-4 bg-[#FFD166] hover:bg-[#FFC744] text-background shadow-lg shadow-yellow-500/20 transition-all duration-300 transform hover:scale-105">
             <Link href="https://metodosonomilitar0.netlify.app/" target="_blank" aria-label="Acessar Área do Método Sono Militar">
-                ENTRE AGORA
+                ABRIR MÉTODO SONO MILITAR
             </Link>
           </Button>
         </CardFooter>
